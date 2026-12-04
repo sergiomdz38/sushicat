@@ -5,7 +5,7 @@ function App() {
   return (
     <>
       <Titulo />
-      
+      // información de la app
     </>
   )
 }
